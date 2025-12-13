@@ -4,7 +4,7 @@
 
 ---
 
-## 3. 📝 Descripción del Proyecto
+## 1. 📝 Descripción del Proyecto
 
 Este proyecto consiste en un **Web Scraper** desarrollado en Python que extrae información actualizada de la cartelera de cines de una cadena específica (Cinemark Perú). Además, incluye una **API RESTful** simple, construida con el framework **Flask**, para exponer los datos extraídos de manera estructurada (JSON), permitiendo que cualquier aplicación frontend o servicio externo consuma esta información fácilmente.
 
@@ -18,7 +18,7 @@ La finalidad principal es demostrar habilidades en la extracción de datos (web 
 
 ---
 
-## 4. 🚀 Funciones y Características
+## 2. 🚀 Funciones y Características
 
 El proyecto está organizado en dos módulos principales (`Proyecto.py` y `App.py`) que ofrecen las siguientes funcionalidades:
 
@@ -48,10 +48,10 @@ El proyecto está organizado en dos módulos principales (`Proyecto.py` y `App.p
 
 ---
 
-## 5. 🖼️ Demostración del Funcionamiento del Proyecto
+## 3. 🖼️ Demostración del Funcionamiento del Proyecto
 
 *(**Nota:** Aquí deberías añadir una imagen o un GIF de la consola mostrando la salida del script `Proyecto.py` o la respuesta JSON de los endpoints de Flask.)*
-## 6. 🛠️ Instalación y Uso del Proyecto
+## 4. 🛠️ Instalación y Uso del Proyecto
 
 Para ejecutar este proyecto, sigue los siguientes pasos:
 
